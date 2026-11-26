@@ -92,3 +92,7 @@ code or documentation is redistributed here in substantial part.
 ## License
 
 MIT. Copyright RBL Industries LLC 2026.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
